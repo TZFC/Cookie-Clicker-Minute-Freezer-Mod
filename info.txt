@@ -1,0 +1,13 @@
+{
+  "Name": "Minute Garden Freezer",
+  "ID": "minute garden freezer",
+  "Author": "PeachyFang",
+  "Description": "Freeze the Garden at the 0th second of every real-time minute and unfreeze at the 59th second.",
+  "ModVersion": 2,
+  "GameVersion": 2.052,
+  "Date": "28/12/2025",
+  "Dependencies": [],
+  "LanguagePacks": [],
+  "Disabled": 0,
+  "AllowSteamAchievs": 1
+}
